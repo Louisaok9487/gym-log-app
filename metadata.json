@@ -1,0 +1,5 @@
+{
+  "name": "Gym Log",
+  "description": "An intelligent weight training logger that helps you identify and record exercises, with all data securely synced to the cloud via Supabase.",
+  "requestFramePermissions": []
+}
